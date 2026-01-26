@@ -4,53 +4,41 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Home - My Website</title>
- <style>
+  <style>
     body {
       margin: 0;
       font-family: Arial, sans-serif;
     }
 
-    nav {
-      text-align: center;
-      padding: 16px;
-    }
-
-    nav a {
-      text-decoration: none;
-      margin: 0 10px;
-      color: #333;
-      font-weight: 500;
-    }
-
-    main {
-      min-height: calc(100vh - 64px);
+    .center-wrap {
+      height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       text-align: center;
-      padding: 0 16px;
+      gap: 16px;
+    }
+
+    nav a {
+      margin: 0 10px;
+    }
+
+    img {
+      width: 220px;
+      height: auto;
+      border-radius: 10px;
     }
 
     p {
       max-width: 650px;
+      margin: 0;
       line-height: 1.5;
     }
-
-    ul {
-      list-style: none;
-      padding: 0;
-      margin-top: 16px;
-    }
-
-    li {
-      padding: 6px 0;
-    }
   </style>
-  
 </head>
 <body>
-  <nav>
+  <nav style="text-align:center; padding: 16px;">
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
   </nav>
@@ -65,7 +53,4 @@
     </p>
   </main>
 </body>
-
 </html>
-
-
